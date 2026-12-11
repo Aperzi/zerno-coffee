@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><title>Контакты — Кофейня Зерно</title><meta name="description" content="Контакты и бронирование столика в кофейне Зерно"><link rel="icon" href="img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="css/style.css"><script src="js/main.js" defer></script></head><body>
+<header class="header"><a class="logo" href="index.html"><img src="img/logo.svg" width="190" height="48" alt="Кофейня «Зерно» — на главную"></a><button class="burger" aria-label="Открыть меню" aria-expanded="false">☰</button><nav class="nav" id="nav"><a href="index.html">Главная</a><a href="services.html">Меню</a><a href="prices.html">Цены</a><a href="offers.html">Акции</a><a href="contacts.html">Контакты</a></nav></header>
+<main class="container page"><h1>Контакты и бронирование</h1><div class="contacts-layout"><div class="contacts__info"><h2>Как нас найти</h2><p><strong>Адрес:</strong> Караганда</p><p><strong>Телефон:</strong> <a href="tel:+77000000000">+7 700 000 00 00</a></p><p><strong>Часы работы:</strong> Пн–Пт 8:00–22:00, Сб–Вс 9:00–23:00</p><p>Будем рады видеть вас в кофейне «Зерно»!</p></div>
+<form class="form" id="booking-form" novalidate><h2 class="form__title">Забронировать столик</h2>
+<div class="form__field"><label class="form__label" for="name">Имя</label><input class="form__input" id="name" name="name" type="text" autocomplete="name" enterkeyhint="next" required minlength="2"><span class="form__error">Введите имя (не менее 2 букв)</span></div>
+<div class="form__field"><label class="form__label" for="phone">Телефон</label><input class="form__input" id="phone" name="phone" type="tel" autocomplete="tel" enterkeyhint="next" required placeholder="+7 700 000 00 00" pattern="[+0-9\s\-\(\)]{10,18}"><span class="form__error">Введите номер телефона</span></div>
+<div class="form__field"><label class="form__label" for="email">E-mail (необязательно)</label><input class="form__input" id="email" name="email" type="email" autocomplete="email" enterkeyhint="next"><span class="form__error">Проверьте адрес почты</span></div>
+<div class="form__row"><div class="form__field"><label class="form__label" for="date">Дата</label><input class="form__input" id="date" name="date" type="date" required><span class="form__error">Выберите дату</span></div><div class="form__field"><label class="form__label" for="time">Время</label><input class="form__input" id="time" name="time" type="time" min="08:00" max="22:00" step="1800" required><span class="form__error">Выберите время с 8:00 до 22:00</span></div><div class="form__field"><label class="form__label" for="guests">Гостей</label><select class="form__input" id="guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5–8</option></select></div></div>
+<div class="form__field"><label class="form__label" for="comment">Пожелания</label><textarea class="form__input" id="comment" name="comment" rows="4" maxlength="300"></textarea><span class="char-count" id="char-count">0 / 300</span></div>
+<label class="form__check"><input type="checkbox" name="agree" required><span>Согласен(а) на обработку персональных данных</span></label><button class="btn form__submit" type="submit">Отправить заявку</button><p class="form__success" role="status" hidden>Спасибо! Заявка заполнена. Это демонстрационная форма: сервер для отправки заявок не подключён.</p></form>
+
+<!-- ПР 16: адаптивная карта. Сейчас указана Караганда без точного адреса. -->
+<section class="map-block">
+  <h2>Мы на карте</h2>
+  <iframe class="map"
+          src="https://www.google.com/maps?q=Karaganda%2C%20Kazakhstan&output=embed"
+          title="Караганда на карте"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <a class="btn btn--outline map__link"
+     href="https://www.google.com/maps/search/?api=1&query=Karaganda%2C%20Kazakhstan"
+     target="_blank" rel="noopener">Открыть в приложении карт</a>
+  <p class="media-note">Для точного адреса кофейни замените Караганду на ваш адрес в ссылках карты.</p>
+</section>
+</div>
+</main>
+<footer class="footer">
+  <div class="container footer__grid">
+    <a class="footer__logo" href="index.html">
+      <img src="img/logo.svg" width="160" height="40" alt="Кофейня Зерно">
+    </a>
+    <div class="footer__contacts">
+      <p>Кофейня «Зерно» · Караганда</p>
+      <a href="tel:+77000000000">+7 700 000 00 00</a>
+    </div>
+    <nav class="footer__nav" aria-label="Меню в подвале">
+      <a href="services.html">Меню</a>
+      <a href="prices.html">Цены</a>
+      <a href="offers.html">Акции</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <p class="footer__copy">© 2026 Кофейня «Зерно»</p>
+  </div>
+</footer></body></html>

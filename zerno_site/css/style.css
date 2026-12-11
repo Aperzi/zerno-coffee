@@ -1,0 +1,142 @@
+*{box-sizing:border-box}body{margin:0;font:16px Arial,sans-serif;line-height:1.5;color:#33251e;background:#fffaf4}img{max-width:100%;height:auto;display:block}.container{max-width:1100px;margin:auto;padding:24px}.header{position:sticky;top:0;background:#4b2e1e;color:white;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;z-index:5}.logo{color:white;font-size:22px;font-weight:bold;text-decoration:none}.nav{display:flex;gap:20px}.nav a{color:white;text-decoration:none;padding:10px}.burger{display:none;background:none;color:white;border:0;font-size:26px}.hero{padding:35px 5%;display:flex;flex-direction:column;gap:24px;background:#f5e9da}.hero h1{font-size:32px;line-height:1.2}.hero img{width:100%;border-radius:12px}.btn,.mobile-cta{display:inline-block;background:#d98e04;color:white;padding:14px 22px;border-radius:8px;text-decoration:none;font-weight:bold}.cards{display:flex;flex-wrap:wrap;gap:16px}.cards article,.plans article{flex:1 1 220px;background:white;border:1px solid #e5d8c8;border-radius:10px;padding:18px}.about img{max-width:500px;border-radius:10px}.page{padding-top:28px}.chips{display:flex;gap:8px;overflow-x:auto;margin:16px 0}.chips a{white-space:nowrap;padding:10px 18px;border:1px solid #4b2e1e;border-radius:24px;color:#4b2e1e;text-decoration:none;min-height:44px}.product{padding:0!important;overflow:hidden}.product img{width:100%;aspect-ratio:4/3;object-fit:cover}.product div{padding:14px}.mobile-cta{position:fixed;bottom:12px;left:12px;right:12px;text-align:center;z-index:4}.footer{background:#4b2e1e;color:white;padding:24px;text-align:center}.footer a{color:white}.price-table,.compare{width:100%;border-collapse:collapse;background:white;margin:12px 0 32px}.price-table th,.price-table td,.compare th,.compare td{padding:12px;border-bottom:1px solid #ddd;text-align:left}.price-table th{background:#4b2e1e;color:white}.table-wrap{overflow-x:auto}.compare{min-width:640px}.plans{display:flex;flex-wrap:wrap;gap:16px}.plans article{flex:1 1 260px}.plans b{font-size:24px}
+@media(min-width:768px){.container{padding:32px}.hero{flex-direction:row;align-items:center;padding:55px 8%}.hero>*{flex:1}.hero h1{font-size:40px}.cards article{flex-basis:calc(50% - 16px)}.mobile-cta{display:none}.chips{flex-wrap:wrap}}
+@media(min-width:1024px){.hero h1{font-size:48px}.cards article{flex-basis:calc(25% - 16px)}}
+@media(max-width:767px){.burger{display:block}.nav{display:none;position:absolute;top:58px;left:0;right:0;background:#4b2e1e;flex-direction:column;padding:12px}.nav.open{display:flex}.price-table thead{display:none}.price-table,.price-table tbody,.price-table tr,.price-table td{display:block;width:100%}.price-table tr{border:1px solid #ddd;border-radius:8px;margin-bottom:12px;overflow:hidden}.price-table td{display:flex;justify-content:space-between}.price-table td:before{content:attr(data-label);font-weight:bold}.price-table td:last-child{border:0}}
+@media(hover:hover){a:hover{opacity:.8}}
+@media print{.header,.footer,.btn,.mobile-cta{display:none}body{color:black;background:white}}
+
+
+/* ПР 9 — резиновая типографика и контейнер */
+.container { width: 100%; max-width: 1100px; margin-left: auto; margin-right: auto; }
+h1 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; }
+h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
+p { max-width: 68ch; }
+.btn, .mobile-cta { font-size: clamp(0.95rem, 1.4vw, 1.1rem); }
+.product b, .plans b { font-size: clamp(1.1rem, 2vw, 1.5rem); }
+@media (min-width: 1600px) { .container { max-width: 1200px; } }
+@media (max-width: 360px) { .container { padding-left: 14px; padding-right: 14px; } .header { padding-left: 14px; padding-right: 14px; } }
+/* ПР 8 — цвет кнопок Bootstrap в цветах сайта */
+.btn-coffee { background: #4b2e1e; color: #fff; border-color: #4b2e1e; }
+.btn-coffee:hover, .btn-coffee:focus { background: #d98e04; color: #fff; border-color: #d98e04; }
+
+
+/* ПР 12 — SVG, иконки и волна */
+.logo img { width: clamp(120px, 30vw, 190px); height: auto; }
+.icon { width: 20px; height: 20px; flex-shrink: 0; vertical-align: middle; }
+.icon--big { width: clamp(32px, 4vw, 48px); height: clamp(32px, 4vw, 48px); margin-bottom: 12px; color: #D98E04; }
+.footer__link { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; color: #fff; text-decoration: none; }
+.wave { display: block; width: 100%; height: clamp(24px, 5vw, 80px); }
+.wave path { fill: #f5e9da; }
+.chips a { display: inline-flex; align-items: center; gap: 7px; }
+@media (hover: hover) { .feature:hover .icon--big { color: #4b2e1e; } }
+
+/* ПР 13 — слайдер, аккордеон и модальные окна */
+.reviews, .faq { padding-block: clamp(2.5rem, 6vw, 6rem); }
+.reviews__head { display:flex; justify-content:space-between; align-items:center; gap:16px; }
+.reviews__controls { display:flex; gap:8px; }
+.reviews__track { display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth; padding-bottom:12px; -webkit-overflow-scrolling:touch; }
+.review { flex:0 0 85%; scroll-snap-align:start; margin:0; padding:24px; background:#fff; border:1px solid #e5d8c8; border-radius:12px; }
+.review footer { color:#765b48; font-weight:bold; }
+.slider-btn { width:44px; height:44px; border:1px solid #4b2e1e; border-radius:50%; background:#fff; font-size:24px; cursor:pointer; }
+.reviews__dots { display:flex; justify-content:center; gap:8px; padding-top:14px; }
+.reviews__dot { width:9px; height:9px; padding:0; border:0; border-radius:50%; background:#cbb9a8; }
+.reviews__dot[aria-current="true"] { background:#4b2e1e; transform:scale(1.25); }
+@media (min-width:768px) { .review { flex-basis:calc(50% - 8px); } }
+@media (min-width:1024px) { .review { flex-basis:calc((100% - 32px) / 3); } }
+@media (hover:none) { .reviews__controls { display:none; } }
+.faq { background:#f5e9da; }
+.faq__item { border-bottom:1px solid #e5d8c8; }
+.faq__question { display:flex; justify-content:space-between; align-items:center; gap:16px; min-height:56px; padding:12px 0; font-weight:700; cursor:pointer; list-style:none; }
+.faq__question::-webkit-details-marker { display:none; }
+.faq__question::after { content:"+"; font-size:28px; line-height:1; transition:transform .3s; }
+.faq__item[open] .faq__question::after { transform:rotate(45deg); }
+.faq__answer { padding-bottom:16px; }
+@media (pointer:coarse) { .faq__question { min-height:64px; } }
+.btn--outline { margin-left:8px; background:transparent; color:#4b2e1e; border:2px solid #4b2e1e; }
+.dialog { width:min(90vw,480px); padding:0; border:0; border-radius:12px; max-height:85vh; overflow:auto; }
+.dialog::backdrop { background:rgba(0,0,0,.5); }
+.dialog__body { position:relative; padding:24px; }
+.dialog[open] { animation:dialog-in .22s ease-out; }
+@keyframes dialog-in { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+.dialog__close { position:absolute; top:8px; right:12px; width:40px; height:40px; border:0; border-radius:50%; background:#f5e9da; font-size:26px; cursor:pointer; }
+.product__image-button { display:block; width:100%; padding:0; border:0; background:transparent; cursor:pointer; }
+.product__image-button img { width:100%; aspect-ratio:4/3; object-fit:cover; }
+.product-dialog img { width:100%; max-height:45vh; object-fit:contain; border-radius:8px; }
+@media (max-width:767px) { .dialog { width:100%; max-width:100%; margin:auto 0 0; border-radius:16px 16px 0 0; } .dialog__body { padding-bottom:calc(24px + env(safe-area-inset-bottom)); } .dialog .btn { width:100%; } }
+
+/* ПР 14 — форма бронирования */
+.btn { border:0; font:inherit; cursor:pointer; }
+.contacts { display:flex; flex-direction:column; gap:32px; }
+.form { padding:24px; background:#fff; border:1px solid #e5d8c8; border-radius:12px; }
+.form__field { display:flex; flex-direction:column; gap:6px; margin-bottom:16px; }
+.form__label { font-weight:700; }
+.form__input { width:100%; min-height:48px; padding:10px 14px; font:inherit; font-size:16px; border:1px solid #bfae9c; border-radius:8px; background:#fff; }
+.form__input:focus-visible { outline:3px solid #D98E04; outline-offset:1px; }
+.form__check { display:flex; align-items:flex-start; gap:10px; margin-bottom:20px; cursor:pointer; }
+.form__check input { width:24px; height:24px; flex-shrink:0; accent-color:#D98E04; }
+.form__submit { width:100%; min-height:52px; }
+.form__error { display:none; color:#b00020; font-size:14px; }
+.form--checked .form__input:invalid { border-color:#b00020; background:#fff5f5; }
+.form--checked .form__input:invalid + .form__error { display:block; }
+.form__success { margin-top:16px; padding:16px; background:#e5f4e4; border-radius:8px; }
+.char-count { color:#765b48; font-size:14px; text-align:right; }
+.subscribe { padding-block:24px; }
+.subscribe__form { display:flex; flex-direction:column; gap:10px; max-width:560px; }
+.subscribe__form input { min-height:48px; padding:10px 14px; font:inherit; font-size:16px; border:1px solid #bfae9c; border-radius:8px; }
+.subscribe__success { color:#286b32; }
+@media (min-width:768px) { .form__row { display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; } .form__submit { width:auto; padding-inline:40px; } .subscribe__form { flex-direction:row; align-items:center; flex-wrap:wrap; } .subscribe__form label { flex-basis:100%; } .subscribe__form input { flex:1; } }
+@media (min-width:1024px) { .contacts { flex-direction:row; align-items:flex-start; } .contacts__info { flex:1; } .form { flex:1.3; padding:40px; } }
+
+/* ПР 15 — запасные значения и единый вид в браузерах */
+.hero { min-height:calc(100vh - 70px); min-height:calc(100svh - 70px); }
+.product img { height:220px; height:auto; }
+@supports not (aspect-ratio:1 / 1) { .product__image-button img { height:220px; } .product img { height:220px; } }
+.form__input { -webkit-appearance:none; appearance:none; }
+select.form__input { padding-right:40px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%234B2E1E' stroke-width='2'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 12px center; background-size:20px; }
+.chips { scrollbar-width:none; }
+.chips::-webkit-scrollbar { display:none; }
+.reviews__track { -webkit-scroll-snap-type:x mandatory; }
+@media (min-width:768px) { .subscribe__form { gap:12px; } }
+
+
+/* ПР 16 — адаптивные видео и карта */
+.video-block, .gallery-block { padding-block: clamp(2.5rem, 6vw, 6rem); }
+.video { display: block; width: 100%; max-width: 960px; height: auto; aspect-ratio: 16 / 9; margin-inline: auto; border: 0; border-radius: 12px; background: #000; }
+.map-block { width: 100%; margin-top: 32px; }
+.map { display: block; width: 100%; aspect-ratio: 4 / 3; border: 0; border-radius: 12px; margin-top: 16px; }
+.map__link { display: inline-block; margin-top: 12px; }
+.media-note { color: #765b48; font-size: 14px; }
+@media (min-width: 1024px) { .map { aspect-ratio: 16 / 10; } .map__link { display: none; } }
+
+/* ПР 17 — карточки и галерея на Grid, подвал по областям */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
+.cards article { min-width: 0; }
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px; }
+.plans article { min-width: 0; }
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.gallery__item { width: 100%; height: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; }
+.gallery__item--big { grid-column: span 2; grid-row: span 2; }
+.footer__grid { display: grid; gap: 18px; grid-template-areas: "logo" "contacts" "nav" "copy"; justify-items: center; }
+.footer__logo { grid-area: logo; }
+.footer__contacts { grid-area: contacts; }
+.footer__nav { grid-area: nav; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; }
+.footer__nav a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; }
+.footer__copy { grid-area: copy; margin: 0; opacity: .75; }
+.error-page { min-height: 55vh; padding-block: 12vh; }
+@media (min-width: 768px) {
+  .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .footer__grid { grid-template-columns: 1fr 1fr; grid-template-areas: "logo nav" "contacts nav" "copy copy"; justify-items: stretch; }
+  .footer__nav { justify-content: flex-end; }
+}
+@media (min-width: 1024px) {
+  .footer__grid { grid-template-columns: 1fr 1fr 1fr; grid-template-areas: "logo contacts nav" "copy copy copy"; align-items: center; }
+}
+
+/* ПР 17 — контакты: форма первой на телефоне, справа на компьютере */
+.contacts-layout { display: grid; grid-template-areas: "form" "info" "map"; gap: 24px; }
+.contacts-layout > .form { grid-area: form; }
+.contacts-layout > .contacts__info { grid-area: info; }
+.contacts-layout > .map-block { grid-area: map; min-width: 0; }
+@media (min-width: 1024px) {
+  .contacts-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); grid-template-areas: "info form" "map form"; align-items: start; }
+}

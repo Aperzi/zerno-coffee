@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Моё портфолио — веб-дизайнер</title>
+  <meta name="description" content="Учебное портфолио веб-дизайнера: сайты, навыки и контакты.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#top">ПОРТФОЛИО</a>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="Главное меню">
+      <a href="#about">Обо мне</a><a href="#skills">Навыки</a><a href="#projects">Проекты</a><a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro container" id="top">
+      <p class="eyebrow">ВЕБ-ДИЗАЙН · ВЁРСТКА</p>
+      <h1>Привет! Я начинающий веб-дизайнер</h1>
+      <p>Создаю понятные и адаптивные сайты для телефонов, планшетов и компьютеров.</p>
+      <a class="button" href="#contacts">Связаться</a>
+    </section>
+    <section class="section container" id="about">
+      <h2>Обо мне</h2>
+      <p>Я учусь создавать сайты и интерфейсы. Работаю с Figma, HTML и CSS, изучаю JavaScript. Люблю аккуратный дизайн, понятную структуру и удобство на разных устройствах.</p>
+    </section>
+    <section class="section container" id="skills">
+      <h2>Навыки</h2>
+      <ul class="tags">
+        <li>Figma</li><li>HTML</li><li>CSS</li><li>Flexbox</li><li>Grid</li><li>Bootstrap</li><li>Адаптивная вёрстка</li><li>SVG</li><li>JavaScript</li><li>GitHub</li>
+      </ul>
+    </section>
+    <section class="section container" id="projects">
+      <h2>Мои проекты</h2>
+      <div class="projects">
+        <article class="project">
+          <img src="../zerno_site/img/чашка кофе на столе.webp" width="600" height="600" loading="lazy" alt="Кофейня Зерно">
+          <div class="project__body">
+            <h3>Кофейня «Зерно»</h3>
+            <p>Учебный адаптивный сайт кофейни: меню, цены, акции, контакты, форма бронирования, SVG и Grid.</p>
+            <a href="../zerno_site/index.html">Открыть проект</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section container" id="contacts">
+      <h2>Контакты</h2>
+      <p>Добавь сюда свои настоящие контакты перед публикацией.</p>
+      <div class="contact-links">
+        <a href="mailto:your-email@example.com">Электронная почта</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><p>© 2026 Моё портфолио</p></footer>
+</body>
+</html>
